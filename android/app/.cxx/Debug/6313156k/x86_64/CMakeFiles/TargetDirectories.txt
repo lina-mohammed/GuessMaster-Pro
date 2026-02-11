@@ -1,0 +1,2 @@
+C:/my first/game_of_guss/android/app/.cxx/Debug/6313156k/x86_64/CMakeFiles/edit_cache.dir
+C:/my first/game_of_guss/android/app/.cxx/Debug/6313156k/x86_64/CMakeFiles/rebuild_cache.dir
