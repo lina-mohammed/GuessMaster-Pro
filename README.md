@@ -83,3 +83,31 @@ Arabic is the default language on first launch. Switch between العربية an
 ## 📄 License
 
 MIT. Mascot artwork is original vector art drawn in code; sound effects are original synthesized tones — no third-party copyrighted assets.
+
+## 📱 Multi-Platform Setup (Android / iOS / Web)
+
+Platform folders are generated with Flutter tooling (not hand-written):
+
+```bash
+flutter create --project-name game_of_guss --platforms=android,ios,web .
+flutter pub get
+flutter gen-l10n
+flutter analyze
+flutter test
+flutter build apk --release     # Android
+flutter build web --release     # Web
+flutter build ios --release     # iOS (requires macOS + Xcode)
+```
+
+- Package identifier: set in `android/app/build.gradle` (`applicationId`)
+  and Xcode (`PRODUCT_BUNDLE_IDENTIFIER`) after generation — use a
+  reverse-domain ID you own, e.g. `com.lina.guessmaster`.
+- App icons: replace generated launcher icons / `Assets.xcassets`
+  with the detective mascot artwork before store release.
+- Permissions: the game needs no special Android/iOS permissions
+  (no camera, location, or network features); audio playback and
+  local storage work without runtime permission prompts.
+- Plugin compatibility: `audioplayers` and `shared_preferences`
+  both support Android, iOS, and Web.
+- iOS build verification requires macOS/Xcode and remains pending
+  until run on a Mac.
