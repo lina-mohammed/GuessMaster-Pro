@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import 'app.dart';
-import 'l10n/app_localizations.dart';
 import 'l10n/locale_controller.dart';
 import 'services/settings_service.dart';
 
