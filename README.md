@@ -1,47 +1,85 @@
-# GuessMaster-Pro
+# GuessMaster Pro 🎯
 
-A professional cross-platform (Web/Mobile) puzzle game built with Flutter. Features responsive design, persistent high-score tracking via shared_preferences, and a centralized audio management system for a seamless UX.
+A polished bilingual number-guessing game built with Flutter. Guess the secret number before your attempts run out — with hot/cold proximity hints, an animated detective mascot, star ratings, win streaks, and persistent high scores. Fully localized in **Arabic (RTL, default)** and **English (LTR)** with instant language switching.
 
-## Features
+## ✨ Key Features
 
-- Cross-platform Flutter puzzle game for web and mobile
-- Responsive design
-- Animations and audio playback through a centralized audio management system
-- Persistent high-score tracking using `shared_preferences`
+- 3 difficulty levels: Easy (1–10), Medium (1–50), Hard (1–100)
+- Direction hints (higher/lower) plus hot/cold proximity feedback
+- Guess history chips, remaining-attempts hearts, on-screen number keypad
+- Original animated detective mascot with mood reactions (idle, thinking, celebrating, sad)
+- Star rating (1–3), win streaks, per-level and overall high scores
+- Background music and sound effects, with music / sound / motion settings
+- Confetti win celebration, splash screen, smooth page transitions
+- Arabic/English localization with saved language preference
+- Responsive layout, reduced-motion support
 
-## Tech Stack
+## 🛠️ Technologies & Packages
 
-- Flutter
-- Dart
-- `shared_preferences`
+- **Flutter / Dart**, Material 3
+- `flutter_localizations` + ARB files (`flutter gen-l10n`)
+- `audioplayers` — music and sound effects
+- `confetti` — win celebration
+- `shared_preferences` — scores, streaks, settings, language
 
-## Getting Started
+## 📂 Project Structure
 
-### Prerequisites
-
-- Flutter SDK installed
-- A connected device, emulator, or web browser
-
-### Run Locally
-
-```bash
-git clone https://github.com/lina-mohammed/GuessMaster-Pro.git
-cd GuessMaster-Pro
-flutter pub get
-flutter run
+```
+lib/
+  main.dart            App entry point; loads saved settings/language
+  app.dart             MaterialApp, locale + localization delegates
+  l10n/                ARB translation files + generated AppLocalizations
+  models/              Game level definitions, scoring and star rules
+  screens/             Splash, Home, Levels, Game, Win, Lose, Settings
+  services/            Audio, scores, statistics, settings persistence
+  theme/               App theme
+  widgets/             Mascot, keypad, background, transitions, buttons
+test/                  Unit and widget tests (game logic, localization)
+assets/sounds/         Original synthesized sound effects and music
 ```
 
-## Screenshots
+## 🚀 Getting Started
 
-<!-- TODO: Add screenshots of the game here. -->
+```bash
+flutter pub get
+flutter gen-l10n
+flutter run            # or: flutter run -d chrome
+```
 
-## Author
+## 🧪 Running Tests
 
-**Lina Mohammed**
+```bash
+flutter analyze
+flutter test
+```
 
-- GitHub: [@lina-mohammed](https://github.com/lina-mohammed)
+## 🌐 Localization
+
+Arabic is the default language on first launch. Switch between العربية and English instantly from the Home screen toggle or Settings; the choice is saved with SharedPreferences and restored on restart. Layout direction switches automatically (Arabic RTL / English LTR). Translations live in `lib/l10n/app_ar.arb` and `lib/l10n/app_en.arb` — the single source of truth.
+
+## 📸 Screenshots
+
+<!-- TODO: add real screenshots — screenshots/home.png, screenshots/levels.png,
+     screenshots/gameplay.png, screenshots/win.png, screenshots/settings.png -->
+
+| Home | Gameplay | Win |
+|---|---|---|
+| _screenshot placeholder_ | _screenshot placeholder_ | _screenshot placeholder_ |
+
+## 🗺️ Roadmap / Future Improvements
+
+- Achievements screen with unlock animations
+- Daily challenge mode
+- Higher-quality licensed music and sound pack
+- Published store release with real screenshots
+
+## 👩‍💻 Author
+
+**Lina Mohamed Ahmed** — Flutter & Mobile App Developer
+
+- GitHub: https://github.com/lina-mohammed
 - LinkedIn: https://www.linkedin.com/in/tix-code
 
-## License
+## 📄 License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+MIT. Mascot artwork is original vector art drawn in code; sound effects are original synthesized tones — no third-party copyrighted assets.
