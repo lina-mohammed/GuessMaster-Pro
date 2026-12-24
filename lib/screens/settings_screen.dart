@@ -7,6 +7,7 @@ import '../l10n/locale_controller.dart';
 import '../services/audio_manager.dart';
 import '../services/settings_service.dart';
 
+/// Language, music, sound effects, and motion settings (persisted).
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
 

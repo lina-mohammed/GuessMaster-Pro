@@ -13,6 +13,7 @@ import '../widgets/detective_mascot.dart';
 import 'game_screen.dart';
 import 'home_screen.dart';
 
+/// Victory celebration: stars, confetti, score, streak.
 class WinScreen extends StatefulWidget {
   final int score;
   final int attempts;

@@ -16,6 +16,7 @@ import '../widgets/responsive_container.dart';
 import 'level_screen.dart';
 import 'settings_screen.dart';
 
+/// Landing screen: mascot, best score, language toggle, start button.
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
 

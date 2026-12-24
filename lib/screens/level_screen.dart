@@ -10,6 +10,7 @@ import '../services/audio_manager.dart';
 import '../widgets/mute_button.dart';
 import 'game_screen.dart';
 
+/// Difficulty selection; each level shows range and attempt count.
 class LevelScreen extends StatelessWidget {
   const LevelScreen({super.key});
 

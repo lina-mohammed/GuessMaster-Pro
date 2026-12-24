@@ -19,6 +19,7 @@ import '../widgets/responsive_container.dart';
 import 'lose_screen.dart';
 import 'win_screen.dart';
 
+/// Core gameplay: guessing, hints, hearts, history, keypad.
 class GameScreen extends StatefulWidget {
   final GameLevel level;
   const GameScreen({super.key, required this.level});
