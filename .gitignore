@@ -11,8 +11,10 @@
 migrate_working_dir/
 
 # IntelliJ related
+*.iml
 *.ipr
 *.iws
+.idea/
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -33,6 +35,7 @@ coverage/
 **/android/gradlew.bat
 **/android/local.properties
 **/android/**/GeneratedPluginRegistrant.java
+**/android/app/.cxx/
 **/android/key.properties
 *.jks
 *.keystore
